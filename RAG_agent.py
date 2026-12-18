@@ -23,7 +23,7 @@ llm = ChatOpenRouter(
 # Our Embedding Model - has to also be compatible with the LLM
 embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
-pdf_path = "Global Marketing Research  Gains  Gaps  and Guardrails.pdf"
+pdf_path = "data/raw/Global Marketing Research  Gains  Gaps  and Guardrails.pdf"
 
 
 # Safety measure I have put for debugging purposes :)
