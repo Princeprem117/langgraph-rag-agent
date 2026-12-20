@@ -24,8 +24,6 @@ The agent follows this architecture:
    - Executes retrieval and feeds results back to LLM
    - Returns final answer
 
-![Architecture Diagram](.claude/diagrams/rag_architecture.svg)
-
 ## Requirements
 
 - Python 3.10+
