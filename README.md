@@ -70,7 +70,6 @@ What is your question: What were the top performing sectors in 2024?
 Type `exit` or `quit` to stop the agent.
 
 ## Project Structure
-
 ```
 ├── RAG_Agent.py          # Main agent implementation
 ├── requirements.txt      # Python dependencies
