@@ -1,6 +1,6 @@
 # langgraph-rag-agent
 
-A conversational AI agent that uses Retrieval-Augmented Generation (RAG) with LangGraph to answer questions about stock market performance in 2024.
+A conversational AI agent that uses Retrieval-Augmented Generation (RAG) with LangGraph to answer questions about provided PDF.
 
 ## Overview
 
@@ -61,7 +61,7 @@ Run the agent:
 python RAG_Agent.py
 ```
 
-Then ask questions about the stock market performance data:
+Then ask questions about the pdf data:
 
 ```
 What is your question: What were the top performing sectors in 2024?
