@@ -9,7 +9,6 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.tools import tool
 from langchain_chroma import Chroma
 from dotenv import load_dotenv
-# from langchain_openai import OpenAIEmbeddings   <- remove
 from langchain_huggingface import HuggingFaceEmbeddings
 
 
@@ -81,7 +80,7 @@ retriever = vectorstore.as_retriever(
 @tool
 def retriever_tool(query: str) -> str:
     """
-    This tool searches and returns the information from the Stock Market Performance 2024 document.
+    This tool searches and returns the information from the document.
     """
 
     docs = retriever.invoke(query)
